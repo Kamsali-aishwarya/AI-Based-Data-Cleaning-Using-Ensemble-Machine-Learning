@@ -1,0 +1,25 @@
+body {
+    background: black;
+    color: #00ffff;
+    font-family: 'Orbitron', sans-serif;
+}
+
+h1 {
+    text-align: center;
+    color: cyan;
+    text-shadow: 0 0 20px cyan;
+}
+
+.card {
+    background: rgba(0,0,0,0.7);
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 0 20px cyan;
+    margin: 10px 0;
+}
+
+button {
+    background: linear-gradient(45deg, cyan, blue);
+    color: black;
+    border-radius: 10px;
+}

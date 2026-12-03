@@ -1,0 +1,15 @@
+﻿.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+.streamlit/secrets.toml
+.streamlit/*
+!.streamlit/config.toml
+*.db
+users.json
+data/
+reports/
+*.xlsx
+*.pdf
+chart.png
